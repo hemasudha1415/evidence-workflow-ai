@@ -1,0 +1,116 @@
+.add-event-form__toggle {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: var(--brass-700);
+  background: var(--brass-100);
+  border: 1px dashed var(--brass-600);
+  border-radius: var(--radius-md);
+  padding: 10px 16px;
+  cursor: pointer;
+  width: 100%;
+  text-align: left;
+}
+
+.add-event-form__toggle:hover {
+  background: var(--brass-100);
+  filter: brightness(0.97);
+}
+
+.add-event-form {
+  padding: var(--space-5);
+}
+
+.add-event-form__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-4);
+}
+
+.add-event-form__close {
+  background: none;
+  border: none;
+  font-size: 20px;
+  line-height: 1;
+  color: var(--text-500);
+  cursor: pointer;
+}
+
+.add-event-form__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-3) var(--space-4);
+}
+
+.add-event-form__grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+  color: var(--text-500);
+}
+
+.add-event-form__grid input[type='text'],
+.add-event-form__grid input[type='datetime-local'],
+.add-event-form__grid select,
+.add-event-form__grid textarea {
+  font-family: var(--font-body);
+  font-size: 13px;
+  padding: 8px 10px;
+  border: 1px solid var(--line-300);
+  border-radius: var(--radius-sm);
+  color: var(--text-900);
+  background: var(--paper-000);
+}
+
+.add-event-form__notes {
+  grid-column: span 3;
+}
+
+.add-event-form__checkbox {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px !important;
+}
+
+.add-event-form__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.add-event-form__cancel {
+  background: none;
+  border: 1px solid var(--line-300);
+  border-radius: var(--radius-sm);
+  padding: 8px 14px;
+  font-size: 12.5px;
+  color: var(--text-500);
+  cursor: pointer;
+}
+
+.add-event-form__submit {
+  background: var(--ink-900);
+  color: var(--text-on-ink);
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 8px 16px;
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.add-event-form__submit:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+@media (max-width: 700px) {
+  .add-event-form__grid {
+    grid-template-columns: 1fr;
+  }
+  .add-event-form__notes {
+    grid-column: span 1;
+  }
+}

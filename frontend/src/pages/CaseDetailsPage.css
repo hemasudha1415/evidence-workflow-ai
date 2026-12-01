@@ -1,0 +1,44 @@
+.case-details__badges {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.case-details__info {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+  margin: 0;
+  padding: var(--space-4) var(--space-5);
+  background: var(--paper-000);
+  border: 1px solid var(--line-300);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.case-details__info dt {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-500);
+  margin-bottom: 3px;
+}
+
+.case-details__info dd {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text-900);
+}
+
+.case-details__evidence-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: var(--space-4);
+}
+
+@media (max-width: 800px) {
+  .case-details__info {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

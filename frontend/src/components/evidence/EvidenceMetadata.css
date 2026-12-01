@@ -1,0 +1,36 @@
+.evidence-metadata {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4) var(--space-6);
+  margin: 0;
+}
+
+.evidence-metadata dt {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-500);
+  margin-bottom: 3px;
+}
+
+.evidence-metadata dd {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--text-900);
+}
+
+.evidence-metadata dd a {
+  color: var(--brass-700);
+  text-decoration: none;
+}
+
+.evidence-metadata dd a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+  .evidence-metadata {
+    grid-template-columns: 1fr;
+  }
+}

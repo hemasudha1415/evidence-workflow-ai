@@ -1,0 +1,81 @@
+/*
+  Design language: "case ledger."
+  This is an instrument for reading evidence-handling records, not a
+  marketing surface — the palette and type system borrow from official
+  case documentation and measurement instruments (ledgers, evidence tags,
+  surveyor's rules) rather than generic SaaS-dashboard conventions.
+
+  Palette
+  -------
+  --ink-900   #14192A   deep navy-black   sidebar / header surfaces
+  --ink-700   #1F2740   raised navy       hover/active states on dark
+  --ink-500   #445068   muted navy        secondary text on dark
+  --paper-100 #F1F2EF   cool paper        app background
+  --paper-000 #FFFFFF   white             card surfaces
+  --line-300  #DBDDD7   hairline          borders/dividers
+  --text-900  #171B22   primary text
+  --text-500  #5B6270   secondary text
+  --brass-600 #A9752E   brass accent      primary interactive accent
+  --brass-100 #F3E7D4   brass tint        highlighted backgrounds
+  --status-ok      #2F6E52  normal / completed
+  --status-ok-tint #E4EFE9
+  --status-warn      #B8862C  delayed / incomplete
+  --status-warn-tint #F6ECD9
+  --status-critical      #9C3B34  critical / missing
+  --status-critical-tint #F5E1DF
+  --status-sequence      #4A5FA0  sequence anomaly
+  --status-sequence-tint #E4E7F3
+*/
+
+:root {
+  --ink-900: #14192a;
+  --ink-700: #1f2740;
+  --ink-500: #445068;
+  --paper-100: #f1f2ef;
+  --paper-000: #ffffff;
+  --line-300: #dbddd7;
+  --line-200: #e7e8e3;
+  --text-900: #171b22;
+  --text-500: #5b6270;
+  --text-on-ink: #eef0f6;
+  --text-on-ink-muted: #9aa4bd;
+
+  --brass-600: #a9752e;
+  --brass-700: #8a5f24;
+  --brass-100: #f3e7d4;
+
+  --status-ok: #2f6e52;
+  --status-ok-tint: #e4efe9;
+  --status-warn: #b8862c;
+  --status-warn-tint: #f6ecd9;
+  --status-high: #b5541f;
+  --status-high-tint: #f5e2d5;
+  --status-critical: #9c3b34;
+  --status-critical-tint: #f5e1df;
+  --status-sequence: #4a5fa0;
+  --status-sequence-tint: #e4e7f3;
+  --status-neutral: #6b7280;
+  --status-neutral-tint: #eceeec;
+
+  --font-display: 'Source Serif 4', 'Iowan Old Style', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+
+  --shadow-card: 0 1px 2px rgba(20, 25, 42, 0.06), 0 1px 0 rgba(20, 25, 42, 0.03);
+  --shadow-raised: 0 4px 16px rgba(20, 25, 42, 0.1);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --sidebar-width: 240px;
+  --topbar-height: 64px;
+}

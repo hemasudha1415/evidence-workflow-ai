@@ -1,0 +1,141 @@
+.anomaly-card {
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.anomaly-card__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.anomaly-card__badges {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.anomaly-card__meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: 11.5px;
+  color: var(--text-500);
+}
+
+.anomaly-card__evidence-link {
+  color: var(--brass-700);
+  text-decoration: none;
+}
+
+.anomaly-card__evidence-link:hover {
+  text-decoration: underline;
+}
+
+.anomaly-card__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+  margin: 0;
+  padding: var(--space-3) var(--space-4);
+  background: var(--paper-100);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--line-200);
+}
+
+.anomaly-card__grid dt {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-500);
+  margin-bottom: 3px;
+}
+
+.anomaly-card__grid dd {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-900);
+}
+
+.anomaly-card__section p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--text-900);
+  line-height: 1.55;
+}
+
+.anomaly-card__features,
+.anomaly-card__events {
+  list-style: none;
+  margin: 4px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.anomaly-card__features li,
+.anomaly-card__events li {
+  font-size: 12.5px;
+  color: var(--text-900);
+}
+
+.anomaly-card__feature-note {
+  color: var(--text-500);
+}
+
+.anomaly-card__action {
+  border-left: 3px solid var(--brass-600);
+  padding-left: var(--space-3);
+}
+
+.anomaly-card__footer {
+  border-top: 1px solid var(--line-200);
+  padding-top: var(--space-3);
+}
+
+.anomaly-card__review-buttons {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+.anomaly-card__review-btn {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: capitalize;
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-300);
+  background: var(--paper-000);
+  color: var(--text-900);
+  cursor: pointer;
+}
+
+.anomaly-card__review-btn:hover:not(:disabled) {
+  border-color: var(--brass-600);
+  color: var(--brass-700);
+}
+
+.anomaly-card__review-btn--active {
+  background: var(--ink-900);
+  color: var(--text-on-ink);
+  border-color: var(--ink-900);
+  cursor: default;
+}
+
+.anomaly-card__review-btn:disabled {
+  opacity: 0.85;
+}
+
+.anomaly-card__reviewed-by {
+  font-size: 11px;
+  color: var(--text-500);
+  margin: var(--space-2) 0 0;
+}

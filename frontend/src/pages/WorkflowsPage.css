@@ -1,0 +1,65 @@
+.workflows-page__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--space-4);
+}
+
+.workflows-page__card {
+  padding: var(--space-5);
+}
+
+.workflows-page__card-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: var(--space-3);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--line-200);
+}
+
+.workflows-page__version {
+  font-size: 11px;
+  color: var(--text-500);
+}
+
+.workflows-page__steps {
+  list-style: decimal;
+  padding-left: 18px;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.workflows-page__steps li {
+  font-size: 13px;
+}
+
+.workflows-page__step-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.workflows-page__step-label {
+  font-weight: 500;
+  color: var(--text-900);
+}
+
+.workflows-page__optional {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-500);
+  background: var(--status-neutral-tint);
+  border-radius: 4px;
+  padding: 1px 6px;
+}
+
+.workflows-page__step-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 11.5px;
+  color: var(--text-500);
+  margin-top: 2px;
+}

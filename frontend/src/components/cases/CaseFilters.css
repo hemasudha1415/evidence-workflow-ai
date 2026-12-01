@@ -1,0 +1,16 @@
+.case-filters {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.case-filters__select select {
+  font-family: var(--font-body);
+  font-size: 13px;
+  padding: 8px 10px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--line-300);
+  background: var(--paper-000);
+  color: var(--text-900);
+}
